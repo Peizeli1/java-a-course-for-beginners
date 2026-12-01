@@ -1,3 +1,19 @@
+# Java Learning / 我的 Java 学习课程
+
+## 中文 Java 21 学习路线（新增）
+
+从零基础到工程实践，完整 **12 个模块、48 课**，每课包含学习目标、知识讲解、示例、练习与常见误区，并附可运行示例和自动验收的综合项目。
+
+- **开始学习**：[中文课程目录](learning/README.md)
+- **从第 01 课开始**：[Java 平台与开发环境](learning/courses/01-getting-started.md)
+- **记录进度**：[我的学习档案](learning-notes/progress.md)
+- **完成项目**：[图书馆核心服务](learning/capstone/README.md)
+- **验证环境与源码**：在本仓库根目录运行 `./learning/scripts/verify.sh`
+
+中文课程以 Java 21 LTS 为基线，独立于原英文示例。原教程代码及资料保留在原目录；源仓库为 [in28minutes/java-a-course-for-beginners](https://github.com/in28minutes/java-a-course-for-beginners)，遵循原仓库 [MIT License](LICENSE)。
+
+---
+
 # Learn Java Programming in 250 Steps
 
 [![Image](https://www.springboottutorial.com/images/Course-Java-Programming-for-Complete-Beginners-in-250-Steps.png "Java Programming for Complete Beginners in 250 Steps
